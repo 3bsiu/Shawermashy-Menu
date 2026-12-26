@@ -1,0 +1,18 @@
+.open-status{background:#fff;color:#12813c;border-radius:99px;padding:1px 9px;font-weight:800;white-space:nowrap}
+.open-status:before{content:'● '}
+.open-status.closed{color:#b91519}
+.closed-note{margin:0;padding:8px 10px;border-radius:8px;background:#fdecea;color:var(--red-dark);font-size:11px;font-weight:700}
+.method-field{border:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;min-width:0}
+.method-field legend{font-size:12px;font-weight:800;margin-bottom:6px}
+.method-field label{border:2px solid var(--line);border-radius:10px;padding:8px;font-size:12px;font-weight:800;cursor:pointer}
+.method-field input{width:auto;accent-color:var(--red)}
+.method-field label:has(:checked){border-color:var(--red);background:#e329240d}
+.checkout-fields [hidden]{display:none}
+.suggest{margin:14px 0;padding:12px;border-radius:12px;background:var(--cream)}
+.suggest h3{margin:0 0 8px;font-size:13px}
+.suggest button{margin:0 0 6px 6px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 12px;font-size:11px;font-weight:800;cursor:pointer}
+.suggest button:hover{border-color:var(--red);color:var(--red)}
+.cart-drawer{overflow-y:auto}
+.cart-drawer .drawer-head{position:sticky;top:0;background:#fff;z-index:2;flex:none}
+.cart-drawer .cart-items{flex:1 0 auto;overflow:visible}
+.cart-drawer .drawer-footer{flex:none}

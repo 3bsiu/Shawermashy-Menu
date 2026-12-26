@@ -1,0 +1,16 @@
+/* نافذة خيارات التخصيص + سطر الخيار في السلة */
+.option-dialog{width:min(420px,calc(100% - 32px));max-height:calc(100dvh - 32px);padding:0;border:0;border-radius:var(--radius);background:#fff;color:var(--ink);box-shadow:0 25px 70px #0005;overflow:auto}
+.option-dialog::backdrop{background:#0009}
+body:has(.option-dialog[open]){overflow:hidden}
+.option-dialog form{padding:24px;position:relative}
+.option-dialog h2{margin:0 0 18px;padding-left:44px;font-size:20px;line-height:1.6}
+.option-close{position:absolute;top:18px;left:18px;width:36px;height:36px;border:0;border-radius:50%;background:var(--cream);font-size:22px;cursor:pointer}
+.option-dialog fieldset{border:0;margin:0;padding:0;min-width:0}
+.option-dialog legend{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:10px}
+.option-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.option-choice{display:flex;align-items:center;gap:9px;min-height:58px;padding:12px;border:2px solid var(--line);border-radius:14px;font-size:14px;font-weight:800;cursor:pointer}
+.option-choice input{accent-color:var(--red);width:18px;height:18px;margin:0}
+.option-choice:has(:checked){border-color:var(--red);background:#e329240d}
+.option-confirm{width:100%;margin-top:18px;padding:13px;border:0;border-radius:999px;background:var(--red);color:#fff;font-weight:800;cursor:pointer}
+.option-confirm:disabled{background:#c9c4bc;cursor:not-allowed}
+.line-option{font-size:11px;color:var(--muted);margin-bottom:3px}
